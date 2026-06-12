@@ -1,0 +1,18 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Postify.WebAPI/Postify.WebAPI.csproj" Id="883413b1-dac4-414a-9653-d6f5cf3de6bf" />
+  </Folder>
+  <Folder Name="/src/Modules/" />
+  <Folder Name="/src/Modules/Media/" />
+  <Folder Name="/src/Modules/Notify/" />
+  <Folder Name="/src/Modules/Profile/">
+    <Project Path="src/modules/Postify.Modules.Profile.Core/Postify.Modules.Profile.Core.csproj" Id="a09df893-dcbf-4ed1-99e8-85358d4eb233" />
+    <Project Path="src/modules/Postify.Modules.Profile.Infrastructure/Postify.Modules.Profile.Infrastructure.csproj" Id="ddc7a2e6-4ea4-49ba-8915-53cb88560b18" />
+    <Project Path="src/modules/Postify.Modules.Profile/Postify.Modules.Profile.csproj" />
+  </Folder>
+  <Folder Name="/src/Modules/Proof/" />
+  <Folder Name="/src/Modules/Shortak/" />
+  <Folder Name="/src/Shared/">
+    <Project Path="src/Shared/Postify.Shared.Infrastructure/Postify.Shared.Infrastructure.csproj" />
+  </Folder>
+</Solution>
